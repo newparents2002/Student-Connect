@@ -1,0 +1,5 @@
+{
+  "name": "ClassConnect",
+  "description": "A streamlined communication bridge allowing students to send structured messages to teachers, featuring an AI-powered teacher dashboard for efficient response management.",
+  "requestFramePermissions": []
+}
